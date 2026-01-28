@@ -1,0 +1,28 @@
+{
+    "name": "restaurant-system",
+    "version": "1.0.0",
+    "description": "Sistema de Gestión de Restaurante con servidor local",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "test": "node test.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^4.22.1",
+        "multer": "^1.4.5-lts.1",
+        "nodemailer": "^6.10.1",
+        "xlsx": "^0.18.5"
+    },
+    "devDependencies": {
+        "playwright": "^1.57.0",
+        "serve": "^14.2.5"
+    },
+    "keywords": [
+        "restaurant",
+        "pos",
+        "management"
+    ],
+    "author": "MiniMax Agent",
+    "license": "ISC"
+}

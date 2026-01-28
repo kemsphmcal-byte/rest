@@ -1,0 +1,20 @@
+{
+  "restaurantName": "Mija",
+  "ruc": "80012345-6",
+  "address": "Av. España y 15 de Agosto",
+  "phone": "021 123-456",
+  "email": "info@elbuensabor.com",
+  "ivaRate": 10,
+  "invoiceSeries": "001",
+  "timbrado": "12345678",
+  "timbradoStart": "2024-01-01",
+  "timbradoEnd": "2025-12-31",
+  "invoiceCounter": 12,
+  "printerType": "thermal80",
+  "ticketCopies": 2,
+  "emailjsPublicKey": "DBNAK3GSWVikOhvTg",
+  "emailjsServiceId": "service_gakakac",
+  "emailjsTemplateId": "template_nc5ojlh",
+  "gmailUser": "urokang55@gmail.com",
+  "gmailAppPassword": "gvdmpjoblpewmwrb"
+}

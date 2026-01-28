@@ -1,0 +1,58 @@
+[
+  {
+    "id": "c1",
+    "name": "Consumidor Final",
+    "ci": "0",
+    "email": "",
+    "phone": "",
+    "totalPurchases": 267000
+  },
+  {
+    "id": "c2",
+    "name": "Juan Pérez",
+    "ci": "1234567-8",
+    "email": "juan@email.com",
+    "phone": "0981 123456",
+    "totalPurchases": 1525000
+  },
+  {
+    "id": "c3",
+    "name": "María López",
+    "ci": "2345678-9",
+    "email": "maria@email.com",
+    "phone": "0982 234567",
+    "totalPurchases": 850000
+  },
+  {
+    "id": "mkwj9klpyuhsadzqkk",
+    "name": "test",
+    "ci": "1234567890",
+    "email": "favicon@gmail.com",
+    "phone": "",
+    "totalPurchases": 425000
+  },
+  {
+    "id": "mkwkolorrigsyz5o4w",
+    "name": "Luis Benitez",
+    "ci": "5627703",
+    "email": "luikangbenitez16@gmail.com",
+    "phone": "",
+    "totalPurchases": 177000
+  },
+  {
+    "id": "mkwkrjuwlnkgttvfthn",
+    "name": "kang",
+    "ci": "123234d",
+    "email": "asdfasd@gmail.com",
+    "phone": "",
+    "totalPurchases": 25000
+  },
+  {
+    "id": "mkwkt1wa524kf10w8re",
+    "name": "kanguro",
+    "ci": "45642s",
+    "email": "",
+    "phone": "",
+    "totalPurchases": 22000
+  }
+]

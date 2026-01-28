@@ -1,0 +1,182 @@
+[
+  {
+    "id": "p1",
+    "name": "Hamburguesa Clásica",
+    "category": "Hamburguesas",
+    "price": 25000,
+    "stock": 50,
+    "icon": "🍔",
+    "type": "food"
+  },
+  {
+    "id": "p2",
+    "name": "Hamburguesa Doble",
+    "category": "Hamburguesas",
+    "price": 35000,
+    "stock": 30,
+    "icon": "🍔",
+    "type": "food"
+  },
+  {
+    "id": "p3",
+    "name": "Papas Fritas",
+    "category": "Entradas",
+    "price": 12000,
+    "stock": 100,
+    "icon": "🍟",
+    "type": "food",
+    "image": ""
+  },
+  {
+    "id": "p4",
+    "name": "Aros de Cebolla",
+    "category": "Entradas",
+    "price": 10000,
+    "stock": 40,
+    "icon": "🧅",
+    "type": "food",
+    "image": ""
+  },
+  {
+    "id": "p5",
+    "name": "Coca Cola",
+    "category": "Bebidas",
+    "price": 8000,
+    "stock": 100,
+    "icon": "🥤",
+    "type": "drink"
+  },
+  {
+    "id": "p6",
+    "name": "Agua Natural",
+    "category": "Bebidas",
+    "price": 5000,
+    "stock": 80,
+    "icon": "💧",
+    "type": "drink"
+  },
+  {
+    "id": "p7",
+    "name": "Jugo Natural",
+    "category": "Bebidas",
+    "price": 10000,
+    "stock": 50,
+    "icon": "🧃",
+    "type": "drink"
+  },
+  {
+    "id": "p8",
+    "name": "Ensalada Mixta",
+    "category": "Lomitos",
+    "price": 15000,
+    "stock": 25,
+    "icon": "🥗",
+    "type": "food",
+    "image": ""
+  },
+  {
+    "id": "p9",
+    "name": "Pizza Margherita",
+    "category": "Pizzas",
+    "price": 28000,
+    "stock": 20,
+    "icon": "🍕",
+    "type": "food"
+  },
+  {
+    "id": "p10",
+    "name": "Tacos Mexicanos",
+    "category": "Arabes",
+    "price": 22000,
+    "stock": 30,
+    "icon": "🌮",
+    "type": "food",
+    "image": ""
+  },
+  {
+    "id": "p11",
+    "name": "Pastel de Choclo",
+    "category": "Arabes",
+    "price": 20000,
+    "stock": 15,
+    "icon": "🌽",
+    "type": "food",
+    "image": ""
+  },
+  {
+    "id": "p12",
+    "name": "Flan Casero",
+    "category": "Postres",
+    "price": 8000,
+    "stock": 40,
+    "icon": "🍮",
+    "type": "food"
+  },
+  {
+    "id": "p13",
+    "name": "Brownie con Helado",
+    "category": "Postres",
+    "price": 12000,
+    "stock": 25,
+    "icon": "🍫",
+    "type": "food"
+  },
+  {
+    "id": "p14",
+    "name": "Cerveza Artesanal",
+    "category": "Bebidas",
+    "price": 15000,
+    "stock": 60,
+    "icon": "🍺",
+    "type": "drink"
+  },
+  {
+    "id": "p15",
+    "name": "Vino Tinto",
+    "category": "Bebidas",
+    "price": 45000,
+    "stock": 20,
+    "icon": "🍷",
+    "type": "drink"
+  },
+  {
+    "id": "mkv1ykqe3bygpi0au1",
+    "name": "chivito",
+    "category": "Chivitos",
+    "price": 15000,
+    "stock": 5,
+    "image": "",
+    "icon": "🍽️",
+    "type": "food"
+  },
+  {
+    "id": "mkv1z3gu638g9uja1y",
+    "name": "Lomipizza",
+    "category": "Lomipizza",
+    "price": 70000,
+    "stock": 10,
+    "image": "",
+    "icon": "🍽️",
+    "type": "food"
+  },
+  {
+    "id": "mkv1znzmx72ejbtnpo",
+    "name": "salchipapa",
+    "category": "Otros Gourmet",
+    "price": 25000,
+    "stock": 10,
+    "image": "",
+    "icon": "🍽️",
+    "type": "food"
+  },
+  {
+    "id": "mkwh7qhf9n8rk5xu1n",
+    "name": "coca 1lt",
+    "category": "Bebidas",
+    "price": 5000,
+    "stock": 10,
+    "image": "",
+    "icon": "🍽️",
+    "type": "drink"
+  }
+]

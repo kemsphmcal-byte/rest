@@ -1,0 +1,38 @@
+[
+  {
+    "id": "u1",
+    "username": "admin",
+    "password": "admin123",
+    "name": "Administrador",
+    "role": "admin",
+    "active": true,
+    "lastLogin": "2026-01-27T12:02:40.080Z"
+  },
+  {
+    "id": "u2",
+    "username": "mesero",
+    "password": "mesero123",
+    "name": "Mesero Principal",
+    "role": "waiter",
+    "active": true,
+    "lastLogin": "2026-01-27T12:01:30.821Z"
+  },
+  {
+    "id": "u3",
+    "username": "mesero2",
+    "password": "mesero123",
+    "name": "Mesero 2",
+    "role": "waiter",
+    "active": true,
+    "lastLogin": null
+  },
+  {
+    "id": "mkv23qi2dxncq7irryk",
+    "username": "barra",
+    "password": "barra",
+    "name": "barra",
+    "role": "barra",
+    "active": true,
+    "lastLogin": "2026-01-27T12:02:14.503Z"
+  }
+]

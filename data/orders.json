@@ -1,0 +1,759 @@
+[
+  {
+    "id": "mkv22kfbiw38usg86uj",
+    "tableId": "t1",
+    "tableNumber": 1,
+    "orderType": "table",
+    "waiterId": "u1",
+    "waiterName": "Administrador",
+    "items": [
+      {
+        "productId": "p1",
+        "name": "Hamburguesa Clásica",
+        "price": 25000,
+        "category": "Hamburguesas",
+        "type": "food",
+        "quantity": 1,
+        "note": ""
+      },
+      {
+        "productId": "mkv1z3gu638g9uja1y",
+        "name": "Lomipizza",
+        "price": 70000,
+        "category": "Lomipizza",
+        "type": "food",
+        "quantity": 1,
+        "note": ""
+      },
+      {
+        "productId": "p5",
+        "name": "Coca Cola",
+        "price": 8000,
+        "category": "Bebidas",
+        "type": "drink",
+        "quantity": 1,
+        "note": ""
+      }
+    ],
+    "subtotal": 103000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 103000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-26T10:59:47.303Z",
+    "barOnly": false,
+    "drinksDelivered": []
+  },
+  {
+    "id": "mkv25z0h85fjozz357s",
+    "tableId": "t1",
+    "tableNumber": 1,
+    "orderType": "table",
+    "waiterId": "u2",
+    "waiterName": "Mesero Principal",
+    "items": [
+      {
+        "productId": "mkv1z3gu638g9uja1y",
+        "name": "Lomipizza",
+        "price": 70000,
+        "category": "Lomipizza",
+        "type": "food",
+        "quantity": 1,
+        "note": "sin lechuga"
+      },
+      {
+        "productId": "p1",
+        "name": "Hamburguesa Clásica",
+        "price": 25000,
+        "category": "Hamburguesas",
+        "type": "food",
+        "quantity": 1,
+        "note": ""
+      },
+      {
+        "productId": "p10",
+        "name": "Tacos Mexicanos",
+        "price": 22000,
+        "category": "Arabes",
+        "type": "food",
+        "quantity": 1,
+        "note": ""
+      },
+      {
+        "productId": "p5",
+        "name": "Coca Cola",
+        "price": 8000,
+        "category": "Bebidas",
+        "type": "drink",
+        "quantity": 1,
+        "note": ""
+      },
+      {
+        "productId": "p14",
+        "name": "Cerveza Artesanal",
+        "price": 15000,
+        "category": "Bebidas",
+        "type": "drink",
+        "quantity": 1,
+        "note": ""
+      }
+    ],
+    "subtotal": 140000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 140000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-26T11:02:26.177Z",
+    "barOnly": false,
+    "drinksDelivered": []
+  },
+  {
+    "id": "mkv26v5ytusjnjw6dik",
+    "tableId": "t1",
+    "tableNumber": 1,
+    "orderType": "table",
+    "waiterId": "u2",
+    "waiterName": "Mesero Principal",
+    "items": [
+      {
+        "productId": "p14",
+        "name": "Cerveza Artesanal",
+        "price": 15000,
+        "category": "Bebidas",
+        "type": "drink",
+        "quantity": 3,
+        "note": ""
+      }
+    ],
+    "subtotal": 45000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 45000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-26T11:03:07.846Z",
+    "barOnly": false,
+    "drinksDelivered": []
+  },
+  {
+    "id": "mkv2av0gne6mn3ie9jp",
+    "tableId": "t1",
+    "tableNumber": 1,
+    "orderType": "table",
+    "waiterId": "u1",
+    "waiterName": "Administrador",
+    "items": [
+      {
+        "productId": "mkv1z3gu638g9uja1y",
+        "name": "Lomipizza",
+        "price": 70000,
+        "category": "Lomipizza",
+        "type": "food",
+        "quantity": 1,
+        "note": "sin lechuga"
+      }
+    ],
+    "subtotal": 70000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 70000,
+    "status": "cancelled",
+    "client": null,
+    "createdAt": "2026-01-26T11:06:14.272Z",
+    "barOnly": false,
+    "drinksDelivered": [],
+    "editedAt": "2026-01-26T11:06:45.880Z",
+    "editedBy": "Administrador"
+  },
+  {
+    "id": "mkwh5axh0kz1xh9s36ag",
+    "tableId": "t1",
+    "tableNumber": 1,
+    "orderType": "table",
+    "waiterId": "u1",
+    "waiterName": "Administrador",
+    "items": [
+      {
+        "productId": "p1",
+        "name": "Hamburguesa Clásica",
+        "price": 25000,
+        "category": "Hamburguesas",
+        "type": "food",
+        "quantity": 1,
+        "note": ""
+      },
+      {
+        "productId": "p5",
+        "name": "Coca Cola",
+        "price": 8000,
+        "category": "Bebidas",
+        "type": "drink",
+        "quantity": 1,
+        "note": ""
+      }
+    ],
+    "subtotal": 33000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 33000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-27T10:49:35.381Z",
+    "barOnly": false,
+    "drinksDelivered": []
+  },
+  {
+    "id": "mkwh5x5apth1pak0st",
+    "tableId": "t1",
+    "tableNumber": 1,
+    "orderType": "table",
+    "waiterId": "u1",
+    "waiterName": "Administrador",
+    "items": [
+      {
+        "productId": "p3",
+        "name": "Papas Fritas",
+        "price": 12000,
+        "category": "Entradas",
+        "type": "food",
+        "quantity": 1,
+        "note": ""
+      },
+      {
+        "productId": "mkv1ykqe3bygpi0au1",
+        "name": "chivito",
+        "price": 15000,
+        "category": "Chivitos",
+        "type": "food",
+        "quantity": 1,
+        "note": "asdf"
+      },
+      {
+        "productId": "p14",
+        "name": "Cerveza Artesanal",
+        "price": 15000,
+        "category": "Bebidas",
+        "type": "drink",
+        "quantity": 1,
+        "note": ""
+      }
+    ],
+    "subtotal": 42000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 42000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-27T10:50:04.174Z",
+    "barOnly": false,
+    "drinksDelivered": []
+  },
+  {
+    "id": "mkwh6aznsnscv17e6t",
+    "tableId": "t1",
+    "tableNumber": 1,
+    "orderType": "table",
+    "waiterId": "u1",
+    "waiterName": "Administrador",
+    "items": [
+      {
+        "productId": "p14",
+        "name": "Cerveza Artesanal",
+        "price": 15000,
+        "category": "Bebidas",
+        "type": "drink",
+        "quantity": 1,
+        "note": ""
+      }
+    ],
+    "subtotal": 15000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 15000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-27T10:50:22.115Z",
+    "barOnly": false,
+    "drinksDelivered": []
+  },
+  {
+    "id": "mkwh6tw3ycnaptn5mb",
+    "tableId": "t1",
+    "tableNumber": 1,
+    "orderType": "table",
+    "waiterId": "u1",
+    "waiterName": "Administrador",
+    "items": [
+      {
+        "productId": "mkv1ykqe3bygpi0au1",
+        "name": "chivito",
+        "price": 15000,
+        "category": "Chivitos",
+        "type": "food",
+        "quantity": 1,
+        "note": "asdsf"
+      },
+      {
+        "productId": "p14",
+        "name": "Cerveza Artesanal",
+        "price": 15000,
+        "category": "Bebidas",
+        "type": "drink",
+        "quantity": 1,
+        "note": ""
+      }
+    ],
+    "subtotal": 30000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 30000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-27T10:50:46.611Z",
+    "barOnly": false,
+    "drinksDelivered": []
+  },
+  {
+    "id": "mkwh84m3kv7uj2qkv6m",
+    "tableId": "t1",
+    "tableNumber": 1,
+    "orderType": "table",
+    "waiterId": "u1",
+    "waiterName": "Administrador",
+    "items": [
+      {
+        "productId": "mkwh7qhf9n8rk5xu1n",
+        "name": "coca 1lt",
+        "price": 5000,
+        "category": "Bebidas",
+        "type": "drink",
+        "quantity": 1,
+        "note": ""
+      },
+      {
+        "productId": "mkv1ykqe3bygpi0au1",
+        "name": "chivito",
+        "price": 15000,
+        "category": "Chivitos",
+        "type": "food",
+        "quantity": 1,
+        "note": "adf"
+      }
+    ],
+    "subtotal": 20000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 20000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-27T10:51:47.163Z",
+    "barOnly": false,
+    "drinksDelivered": []
+  },
+  {
+    "id": "mkwj6t92dmwsh14w95",
+    "tableId": "t1",
+    "tableNumber": 1,
+    "orderType": "table",
+    "waiterId": "u2",
+    "waiterName": "Mesero Principal",
+    "items": [
+      {
+        "productId": "p1",
+        "name": "Hamburguesa Clásica",
+        "price": 25000,
+        "category": "Hamburguesas",
+        "type": "food",
+        "quantity": 1,
+        "note": "test"
+      },
+      {
+        "productId": "mkwh7qhf9n8rk5xu1n",
+        "name": "coca 1lt",
+        "price": 5000,
+        "category": "Bebidas",
+        "type": "drink",
+        "quantity": 1,
+        "note": ""
+      },
+      {
+        "productId": "mkv1z3gu638g9uja1y",
+        "name": "Lomipizza",
+        "price": 70000,
+        "category": "Lomipizza",
+        "type": "food",
+        "quantity": 1,
+        "note": "sin sal"
+      }
+    ],
+    "subtotal": 100000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 100000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-27T11:46:45.014Z",
+    "barOnly": false,
+    "drinksDelivered": [
+      "mkwh7qhf9n8rk5xu1n"
+    ]
+  },
+  {
+    "id": "mkwjd6lma9dmk4fu6n",
+    "tableId": "t4",
+    "tableNumber": 4,
+    "orderType": "table",
+    "waiterId": "u2",
+    "waiterName": "Mesero Principal",
+    "items": [
+      {
+        "productId": "p3",
+        "name": "Papas Fritas",
+        "price": 12000,
+        "category": "Entradas",
+        "type": "food",
+        "quantity": 1,
+        "note": ""
+      },
+      {
+        "productId": "p8",
+        "name": "Ensalada Mixta",
+        "price": 15000,
+        "category": "Lomitos",
+        "type": "food",
+        "quantity": 1,
+        "note": "sin sal"
+      },
+      {
+        "productId": "mkv1z3gu638g9uja1y",
+        "name": "Lomipizza",
+        "price": 70000,
+        "category": "Lomipizza",
+        "type": "food",
+        "quantity": 1,
+        "note": "sin aceitunas"
+      },
+      {
+        "productId": "p5",
+        "name": "Coca Cola",
+        "price": 8000,
+        "category": "Bebidas",
+        "type": "drink",
+        "quantity": 2,
+        "note": ""
+      }
+    ],
+    "subtotal": 113000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 113000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-27T11:51:42.251Z",
+    "barOnly": false,
+    "drinksDelivered": [
+      "p5"
+    ]
+  },
+  {
+    "id": "mkwjqequ8gn4e4zpnvj",
+    "tableId": "t1",
+    "tableNumber": 1,
+    "orderType": "table",
+    "waiterId": "u2",
+    "waiterName": "Mesero Principal",
+    "items": [
+      {
+        "productId": "p3",
+        "name": "Papas Fritas",
+        "price": 12000,
+        "category": "Entradas",
+        "type": "food",
+        "quantity": 1,
+        "note": "sin queso"
+      },
+      {
+        "productId": "p8",
+        "name": "Ensalada Mixta",
+        "price": 15000,
+        "category": "Lomitos",
+        "type": "food",
+        "quantity": 1,
+        "note": ""
+      },
+      {
+        "productId": "p5",
+        "name": "Coca Cola",
+        "price": 8000,
+        "category": "Bebidas",
+        "type": "drink",
+        "quantity": 2,
+        "note": ""
+      }
+    ],
+    "subtotal": 43000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 43000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-27T12:01:59.334Z",
+    "barOnly": false,
+    "drinksDelivered": [
+      "p5"
+    ]
+  },
+  {
+    "id": "mkwklym7znfjjoktig",
+    "tableId": "t2",
+    "tableNumber": 2,
+    "orderType": "table",
+    "waiterId": "u1",
+    "waiterName": "Administrador",
+    "items": [
+      {
+        "productId": "mkv1z3gu638g9uja1y",
+        "name": "Lomipizza",
+        "price": 70000,
+        "category": "Lomipizza",
+        "type": "food",
+        "quantity": 1,
+        "note": ""
+      },
+      {
+        "productId": "mkwh7qhf9n8rk5xu1n",
+        "name": "coca 1lt",
+        "price": 5000,
+        "category": "Bebidas",
+        "type": "drink",
+        "quantity": 1,
+        "note": ""
+      }
+    ],
+    "subtotal": 75000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 75000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-27T12:26:31.423Z",
+    "barOnly": false,
+    "drinksDelivered": []
+  },
+  {
+    "id": "mkwkqet6bel8y6qvd5",
+    "tableId": "t3",
+    "tableNumber": 3,
+    "orderType": "table",
+    "waiterId": "u1",
+    "waiterName": "Administrador",
+    "items": [
+      {
+        "productId": "p1",
+        "name": "Hamburguesa Clásica",
+        "price": 25000,
+        "category": "Hamburguesas",
+        "type": "food",
+        "quantity": 1,
+        "note": ""
+      }
+    ],
+    "subtotal": 25000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 25000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-27T12:29:59.034Z",
+    "barOnly": false,
+    "drinksDelivered": []
+  },
+  {
+    "id": "mkwkrz0cebc98my7t9k",
+    "tableId": "t1",
+    "tableNumber": 1,
+    "orderType": "table",
+    "waiterId": "u1",
+    "waiterName": "Administrador",
+    "items": [
+      {
+        "productId": "p4",
+        "name": "Aros de Cebolla",
+        "price": 10000,
+        "category": "Entradas",
+        "type": "food",
+        "quantity": 1,
+        "note": ""
+      },
+      {
+        "productId": "p3",
+        "name": "Papas Fritas",
+        "price": 12000,
+        "category": "Entradas",
+        "type": "food",
+        "quantity": 1,
+        "note": ""
+      }
+    ],
+    "subtotal": 22000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 22000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-27T12:31:11.868Z",
+    "barOnly": false,
+    "drinksDelivered": []
+  },
+  {
+    "id": "mkwl029cn8gxtjlz64e",
+    "tableId": "t1",
+    "tableNumber": 1,
+    "orderType": "table",
+    "waiterId": "u1",
+    "waiterName": "Administrador",
+    "items": [
+      {
+        "productId": "mkv1z3gu638g9uja1y",
+        "name": "Lomipizza",
+        "price": 70000,
+        "category": "Lomipizza",
+        "type": "food",
+        "quantity": 1,
+        "note": ""
+      },
+      {
+        "productId": "p5",
+        "name": "Coca Cola",
+        "price": 8000,
+        "category": "Bebidas",
+        "type": "drink",
+        "quantity": 1,
+        "note": ""
+      }
+    ],
+    "subtotal": 78000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 78000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-27T12:37:29.328Z",
+    "barOnly": false,
+    "drinksDelivered": []
+  },
+  {
+    "id": "mkwl45k6f6yvyla9z3e",
+    "tableId": "t1",
+    "tableNumber": 1,
+    "orderType": "table",
+    "waiterId": "u1",
+    "waiterName": "Administrador",
+    "items": [
+      {
+        "productId": "p1",
+        "name": "Hamburguesa Clásica",
+        "price": 25000,
+        "category": "Hamburguesas",
+        "type": "food",
+        "quantity": 1,
+        "note": ""
+      }
+    ],
+    "subtotal": 25000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 25000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-27T12:40:40.230Z",
+    "barOnly": false,
+    "drinksDelivered": []
+  },
+  {
+    "id": "mkwl95t0cm7uye3b6fq",
+    "tableId": "t1",
+    "tableNumber": 1,
+    "orderType": "table",
+    "waiterId": "u1",
+    "waiterName": "Administrador",
+    "items": [
+      {
+        "productId": "p3",
+        "name": "Papas Fritas",
+        "price": 12000,
+        "category": "Entradas",
+        "type": "food",
+        "quantity": 1,
+        "note": ""
+      }
+    ],
+    "subtotal": 12000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 12000,
+    "status": "cancelled",
+    "client": null,
+    "createdAt": "2026-01-27T12:44:33.828Z",
+    "barOnly": false,
+    "drinksDelivered": []
+  },
+  {
+    "id": "mkwlc4nzoq26si3gy1h",
+    "tableId": "t1",
+    "tableNumber": 1,
+    "orderType": "table",
+    "waiterId": "u1",
+    "waiterName": "Administrador",
+    "items": [
+      {
+        "productId": "p3",
+        "name": "Papas Fritas",
+        "price": 12000,
+        "category": "Entradas",
+        "type": "food",
+        "quantity": 2,
+        "note": ""
+      }
+    ],
+    "subtotal": 24000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 24000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-27T12:46:52.319Z",
+    "barOnly": false,
+    "drinksDelivered": []
+  },
+  {
+    "id": "mkwlem4rx2u48fd9qqi",
+    "tableId": "t1",
+    "tableNumber": 1,
+    "orderType": "table",
+    "waiterId": "u1",
+    "waiterName": "Administrador",
+    "items": [
+      {
+        "productId": "p5",
+        "name": "Coca Cola",
+        "price": 8000,
+        "category": "Bebidas",
+        "type": "drink",
+        "quantity": 1,
+        "note": ""
+      }
+    ],
+    "subtotal": 8000,
+    "discount": 0,
+    "discountPercent": 0,
+    "total": 8000,
+    "status": "paid",
+    "client": null,
+    "createdAt": "2026-01-27T12:48:48.267Z",
+    "barOnly": false,
+    "drinksDelivered": []
+  }
+]
